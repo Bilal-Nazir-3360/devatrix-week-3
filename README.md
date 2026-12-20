@@ -50,7 +50,10 @@ CANCELLED: no ticket saved
     src/test_model_side.py pytest tests with a fake model
     cases.jsonl            12 synthetic cases
     results.json           expected vs actual for the 12 cases
+    sample_tickets.json    mock ticket store saved after the sample approve run
     test_results.txt       pytest output
+    requirements.txt       pinned dependencies
+    .gitignore             keeps .env and tickets.json out of git
     .env.example           placeholder keys only
 
 ## Setup (Windows PowerShell)
@@ -85,6 +88,8 @@ Run the tests (no model calls, no API key needed):
     pytest -v
 
 The mock ticket store is `tickets.json`, created in the folder you run from (so `src/tickets.json`). It is ignored by git.
+
+A copy from the sample approve run is saved as `sample_tickets.json` so the stored record can be inspected. The cancelled sample ticket is not in it.
 
 ## The 12 cases
 
