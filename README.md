@@ -19,6 +19,26 @@ Categories: `delivery`, `damaged_item`, `other`.
 7. `cancel` (or anything else) saves nothing. `approve` saves one ticket to the local JSON file.
 8. A second approve for the same draft is blocked ("ALREADY SAVED").
 
+## Sample outputs
+
+Approved ticket (the draft is shown first, the ticket is saved only after the user types approve):
+
+```
+Customer message: My order 1042 has not arrived and it was due 5 days ago
+DRAFT: {'category': 'delivery', 'title': 'Order 1042 Not Arrived', 'description': 'Order 1042 has not arrived and was due 5 days ago.'}
+Approve this ticket? (approve/cancel): approve
+SAVED: ticket 1
+```
+
+Cancelled ticket (nothing is saved):
+
+```
+Customer message: The mug I received is broken
+DRAFT: {'title': 'Received broken mug', 'category': 'damaged_item', 'description': 'The customer received a broken mug.'}
+Approve this ticket? (approve/cancel): cancel
+CANCELLED: no ticket saved
+```
+
 ## Files
 
     src/practice.py        practice: lookup function, allowlist, model tool call
