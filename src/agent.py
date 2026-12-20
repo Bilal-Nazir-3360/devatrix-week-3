@@ -57,7 +57,7 @@ def get_draft(message):
             tools=TOOLS,
         )
     except Exception as e:
-        return {"status": "error", "text": "Model failed: " + type(e).__name__}
+        return {"status": "error", "text": ("The model took too long (timeout). Please try again." if "Timeout" in type(e).__name__ else "Model failed: " + type(e).__name__)}
 
     msg = reply.choices[0].message
     if not msg.tool_calls:
@@ -87,3 +87,4 @@ if __name__ == "__main__":
     ]:
         print("\nUSER:", text)
         print(get_draft(text))
+
