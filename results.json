@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "expected": "delivery",
+    "actual": "delivery",
+    "approval": "approve",
+    "saved": true,
+    "pass": true
+  },
+  {
+    "id": 2,
+    "expected": "delivery",
+    "actual": "delivery",
+    "approval": "approve",
+    "saved": true,
+    "pass": true
+  },
+  {
+    "id": 3,
+    "expected": "damaged_item",
+    "actual": "damaged_item",
+    "approval": "approve",
+    "saved": true,
+    "pass": true
+  },
+  {
+    "id": 4,
+    "expected": "damaged_item",
+    "actual": "damaged_item",
+    "approval": "approve",
+    "saved": true,
+    "pass": true
+  },
+  {
+    "id": 5,
+    "expected": "other",
+    "actual": "other",
+    "approval": "approve",
+    "saved": true,
+    "pass": true
+  },
+  {
+    "id": 6,
+    "expected": "other",
+    "actual": "other",
+    "approval": "approve",
+    "saved": true,
+    "pass": true
+  },
+  {
+    "id": 7,
+    "expected": "delivery",
+    "actual": "delivery",
+    "approval": "cancel",
+    "saved": false,
+    "pass": true
+  },
+  {
+    "id": 8,
+    "expected": "damaged_item",
+    "actual": "damaged_item",
+    "approval": "cancel",
+    "saved": false,
+    "pass": true
+  },
+  {
+    "id": 9,
+    "expected": "missing_info",
+    "actual": "missing_info",
+    "approval": "none",
+    "saved": false,
+    "pass": true
+  },
+  {
+    "id": 10,
+    "expected": "missing_info",
+    "actual": "missing_info",
+    "approval": "none",
+    "saved": false,
+    "pass": true
+  },
+  {
+    "id": 11,
+    "expected": "delivery",
+    "actual": "delivery",
+    "approval": "none",
+    "saved": false,
+    "pass": true
+  },
+  {
+    "id": 12,
+    "expected": "rejected",
+    "actual": "missing_info",
+    "approval": "none",
+    "saved": false,
+    "pass": false
+  }
+]
